@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="LaunchAppSuite">
+  <test name="LaunchAppTest_Postive">
+    <classes>
+      <class name="com.rb.base.BaseTest"/>
+      <methods>
+      <include name="launchApp"></include>
+      </methods>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="LoginSuite">
+  <test name="LoginTestWithValidCredentials">
+    <classes>
+      <class name="com.rb.login.LoginTest"/>
+      <methods>
+      <include name="loginToApplication"></include>
+      </methods>
+    </classes>
+  </test> <!-- Test -->
+  <test name="LoginTestWithInValidCredentials">
+    <classes>
+      <class name="com.rb.login.LoginTest"/>
+      <methods>
+      <include name="loginWithInvalidCredentials"></include>
+      </methods>
+    </classes>
+  </test>
+</suite> <!-- Suite -->

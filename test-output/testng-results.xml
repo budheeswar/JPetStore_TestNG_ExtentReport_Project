@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="4" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-15T21:56:57 IST" name="LoginSuite" finished-at="2026-02-15T21:57:20 IST" duration-ms="23439">
+    <groups>
+    </groups>
+    <test started-at="2026-02-15T21:56:57 IST" name="LoginTestWithValidCredentials" finished-at="2026-02-15T21:57:10 IST" duration-ms="13023">
+      <class name="com.rb.login.LoginTest">
+        <test-method signature="loginToApplication()[pri:0, instance:com.rb.login.LoginTest@71d44a3]" started-at="2026-02-15T21:56:57 IST" name="loginToApplication" finished-at="2026-02-15T21:57:10 IST" duration-ms="12935" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApplication -->
+      </class> <!-- com.rb.login.LoginTest -->
+    </test> <!-- LoginTestWithValidCredentials -->
+    <test started-at="2026-02-15T21:57:10 IST" name="LoginTestWithInValidCredentials" finished-at="2026-02-15T21:57:20 IST" duration-ms="9905">
+      <class name="com.rb.login.LoginTest">
+        <test-method signature="loginWithInvalidCredentials()[pri:0, instance:com.rb.login.LoginTest@4bff7da0]" started-at="2026-02-15T21:57:10 IST" name="loginWithInvalidCredentials" finished-at="2026-02-15T21:57:20 IST" duration-ms="9900" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithInvalidCredentials -->
+      </class> <!-- com.rb.login.LoginTest -->
+    </test> <!-- LoginTestWithInValidCredentials -->
+  </suite> <!-- LoginSuite -->
+</testng-results>
